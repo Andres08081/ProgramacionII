@@ -1,1 +1,0 @@
-print("Bienvenido al Laboratorio 2")
